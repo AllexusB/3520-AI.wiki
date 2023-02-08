@@ -3,49 +3,45 @@ Welcome to the 3520-AI wiki!
 | Command | Flags/Params |  Author |  Description/Notes                                         |                 
 | ------- | ------------ | ------- |  --------------------------------------------------------- |
 | [cat](https://github.com/bgdiekhoff/CPSC-3520-Intro-AI/wiki/*nix-Terminal-Commands-Wiki#cat)| file| Benjamin Diekhoff|  Concatenates a file(s) and displays results|
-|  |-n \<number>  |  | Set the number of lines to read from the file   |   
-|  |file1.txt file2.txt  |  |   |       
-|[another command here](https://URLGoesHere.com)  |  | Allexus Bain |This is a different command that links to its position on this wiki page   | 
-|[another command here](https://URLGoesHere.com)  |  | A. Bain |This is a different command that links to its position on this wiki page   | 
-|other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
-|  |  |  |   |       
-
-|[another command here](https://URLGoesHere.com)  |  | A. Bain |This is a different command that links to its position on this wiki page   | 
-|other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
-
-|[another command here](https://URLGoesHere.com)  |  | A. Bain |This is a different command that links to its position on this wiki page   | 
-|other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
-
-|[another command here](https://URLGoesHere.com)  |  | A. Bain |This is a different command that links to its position on this wiki page   | 
-|other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
-
-|[another command here](https://URLGoesHere.com)  |  | A. Bain |This is a different command that links to its position on this wiki page   | 
-|other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
-
-|[another command here](https://URLGoesHere.com)  |  | A. Bain |This is a different command that links to its position on this wiki page   | 
-|other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
-
-|[another command here](https://URLGoesHere.com)  |  | A. Bain |This is a different command that links to its position on this wiki page   | 
-|other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
-
-|[another command here](https://URLGoesHere.com)  |  | A. Bain |This is a different command that links to its position on this wiki page   | 
-|other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
-
-|[another command here](https://URLGoesHere.com)  |  | A. Bain |This is a different command that links to its position on this wiki page   | 
-|other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
-
-|[another command here](https://URLGoesHere.com)  |  | A. Bain |This is a different command that links to its position on this wiki page   | 
-|other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
-
-|[another command here](https://URLGoesHere.com)  |  | A. Bain |This is a different command that links to its position on this wiki page   | 
-|other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
-
-|[another command here](https://URLGoesHere.com)  |  | A. Bain |This is a different command that links to its position on this wiki page   | 
-|other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
-
-|[another command here](https://URLGoesHere.com)  |  | A. Bain |This is a different command that links to its position on this wiki page   | 
-|other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
- 
+|  |-n \<number>  |B. Diekhoff | Set the number of lines to read from the file   |   
+|  |file1.txt file2.txt  | Allexus Bain | Concatenates both files  |       
+|[cd](https://URLGoesHere.com)  | directory | A. Bain | Change directory   | 
+| |\<no input> | A. Bain | Home directory|
+| |~ | A. Bain| Home directory |
+| |..| A. Bain| Return to previous directory |
+|[chmod](https://URLGoesHere.com)  | file/dir | A. Bain |Changes the file mode to MODE  | 
+|[cp](https://URLGoesHere.com)  | file 1 file 2 | A. Bain |Copies file to designated destination   |  
+|[grep](https://URLGoesHere.com)  | keyword file | A. Bain |Searches for string patterns   |
+| | -l | A. Bain| Only file names with selected lines are printed | 
+|[head](https://URLGoesHere.com)  | file | A. Bain |Print the first 10 lines to standard output for each file   | 
+| |-n | A. Bain| Print the specified value of lines instead of 10 |
+|[help](https://URLGoesHere.com)  | command | A. Bain |Command line Assistance. Type "help --'command name'" for more info   | 
+|[history](https://URLGoesHere.com)  |  | A. Bain |Print a list of previous inputted strings   | 
+|[less](https://URLGoesHere.com)  | file | A. Bain |Read files one page at a time   | 
+|[ls](https://URLGoesHere.com)  |  | A. Bain |List files in current directory |
+| |-a| A. Bain | List all files, including those starting with "." |
+| |-l| A. Bain | Format as a long list |
+| |-h| A. Bain | Print human readable info | 
+|[mkdir](https://URLGoesHere.com)  | directory | A. Bain |Create a directory   | 
+|[mv](https://URLGoesHere.com)  | file 1 file 2 | A. Bain |Move or rename file/directory  | 
+|[pwd](https://URLGoesHere.com)  |  | A. Bain |Print working directory  | 
+|[rm](https://URLGoesHere.com)  | file | A. Bain |Remove or unlink file|
+| |-r| A. Bain |Recursively remove directories and their content  |
+| |fil*e| A. Bain | ? |
+| |*file| A. Bain | Remove all except |
+| |file*| A. Bain | Remove specific file | 
+|[split](https://URLGoesHere.com)  | file | A. Bain | Split files into 1000 lines per file  |
+| |-b| A. Bain | Include byte size in output |
+| |-l| A. Bain | Include records or number lines in output | 
+|[sort](https://URLGoesHere.com)  | file | A. Bain | Group data alphabetically/numerically | 
+|[tail](https://URLGoesHere.com)  | file | A. Bain | Print the last 10 lines of the file to standard output | 
+| |-n| A. Bain | Output for the last NUM lines instead |
+|[touch](https://URLGoesHere.com)  | file | A. Bain |Update access and modification times to current time   | 
+| |-m| A. Bain | Only change the modification time |
+| |-a| A. Bain | Only change the access time |
+|[!](https://URLGoesHere.com)  | | A. Bain |Can be used in conjunction with other symbols. e.g. "!#"   | 
+|[who](https://URLGoesHere.com)  |  | A. Bain | Display information on currently logged in users | 
+|  |  |  |   |   
  
 # Cat
 The 'cat' command in the *nix terminal is used to concatenate and display the contents of one or more files. It can also be used to create new files or to append the contents of one file to another. The command can be used in the following way:  
@@ -71,14 +67,148 @@ You can also use the command to concatenate multiple files and display the resul
  
  
  
- 
-# Another command
-Here I talk about a different command.  
+# cd
+Change directory.  
  
 ## Flags and Parameters  
-### flag 1  
-blah blah blah   
+### ~  
+Home directory.   
  
-### flag 2  
-more blah blah 
+### ..
+Return to previous directory. 
+
+
+# chmod
+Changes the file mode to MODE.  
+
+
+# cp
+Copies file to designated destination.  
+ 
+
+# grep
+Searches for string patterns.  
+ 
+## Flags and Parameters  
+### -l
+Only file names with selected lines are printed.  
+
+
+# head
+Print the first 10 lines to standard output for each file.  
+ 
+## Flags and Parameters  
+### -n 
+Print the specified value of lines instead of 10.  
+
+
+
+# help
+Command line Assistance. 
+Type "help --'command name'" for more info.  
+ 
+
+
+# history
+Print a list of previous inputted strings.  
+
+
+
+# less
+Read files one page at a time.  
+
+
+
+# ls
+List files in current directory.  
+ 
+## Flags and Parameters  
+### -a
+List all files, including those starting with "."   
+ 
+### -l
+Format files as a long list 
+
+### -h
+Print human readable info.
+
+
+# mkdir
+Create a directory.  
+
+
+
+# mv
+Move or rename file/directory.  
+  
+
+
+# pwd
+Print working directory.  
+ 
+
+
+# rm
+Remove or unlink file.  
+ 
+## Flags and Parameters  
+### -r 
+Recursively remove directories and their content.   
+ 
+### fil*e
+Unknown flag type. 
+
+### *file
+Remove all except.
+
+### file*
+Remove specific file 
+
+
+
+# split
+Split files into 1000 lines per file.  
+ 
+## Flags and Parameters  
+### -b  
+Include byte size in output. 
+ 
+### -l 
+Include records or number lines in output. 
+
+
+
+# sort
+Group data alphabetically/numerically.  
+
+
+
+# tail
+Print the last 10 lines of the file to standard output.  
+ 
+## Flags and Parameters  
+### -n 
+Output for the last NUM lines instead.  
+
+
+
+# touch
+Update access and modification times to current time.  
+ 
+## Flags and Parameters  
+### -m  
+Only change the modification time.   
+ 
+### -a  
+Only change the access time. 
+
+
+# !
+Can be used in conjunction with other symbols. 
+e.g. "!#".  
+  
+
+
+# who
+Display information on currently logged in users.  
 
