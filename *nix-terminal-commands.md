@@ -5,42 +5,42 @@ Welcome to the 3520-AI wiki!
 | [cat](https://github.com/bgdiekhoff/CPSC-3520-Intro-AI/wiki/*nix-Terminal-Commands-Wiki#cat)| file| Benjamin Diekhoff|  Concatenates a file(s) and displays results|
 |  |-n \<number>  |B. Diekhoff | Set the number of lines to read from the file   |   
 |  |file1.txt file2.txt  | Allexus Bain | Concatenates both files  |       
-|[cd](https://URLGoesHere.com)  | directory | A. Bain | Change directory   | 
+|[cd](https://github.com/AllexusB/3520-AI/wiki/_new#cd)  | directory | A. Bain | Change directory   | 
 | |\<no input> | A. Bain | Home directory|
 | |~ | A. Bain| Home directory |
 | |..| A. Bain| Return to previous directory |
-|[chmod](https://URLGoesHere.com)  | file/dir | A. Bain |Changes the file mode to MODE  | 
-|[cp](https://URLGoesHere.com)  | file 1 file 2 | A. Bain |Copies file to designated destination   |  
-|[grep](https://URLGoesHere.com)  | keyword file | A. Bain |Searches for string patterns   |
+|[chmod](https://github.com/AllexusB/3520-AI/wiki/_new#chmod)  | file/dir | A. Bain |Changes the file mode to MODE  | 
+|[cp](https://github.com/AllexusB/3520-AI/wiki/_new#cp)  | file 1 file 2 | A. Bain |Copies file to designated destination   |  
+|[grep](https://github.com/AllexusB/3520-AI/wiki/_new#grep)  | keyword file | A. Bain |Searches for string patterns   |
 | | -l | A. Bain| Only file names with selected lines are printed | 
-|[head](https://URLGoesHere.com)  | file | A. Bain |Print the first 10 lines to standard output for each file   | 
+|[head](https://github.com/AllexusB/3520-AI/wiki/_new#head)  | file | A. Bain |Print the first 10 lines to standard output for each file   | 
 | |-n | A. Bain| Print the specified value of lines instead of 10 |
-|[help](https://URLGoesHere.com)  | command | A. Bain |Command line Assistance. Type "help --'command name'" for more info   | 
-|[history](https://URLGoesHere.com)  |  | A. Bain |Print a list of previous inputted strings   | 
-|[less](https://URLGoesHere.com)  | file | A. Bain |Read files one page at a time   | 
-|[ls](https://URLGoesHere.com)  |  | A. Bain |List files in current directory |
+|[help](https://github.com/AllexusB/3520-AI/wiki/_new#help)  | command | A. Bain |Command line Assistance. Type "help --'command name'" for more info   | 
+|[history](https://github.com/AllexusB/3520-AI/wiki/_new#history)  |  | A. Bain |Print a list of previous inputted strings   | 
+|[less](https://github.com/AllexusB/3520-AI/wiki/_new#less)  | file | A. Bain |Read files one page at a time   | 
+|[ls](https://github.com/AllexusB/3520-AI/wiki/_new#ls)  |  | A. Bain |List files in current directory |
 | |-a| A. Bain | List all files, including those starting with "." |
 | |-l| A. Bain | Format as a long list |
 | |-h| A. Bain | Print human readable info | 
-|[mkdir](https://URLGoesHere.com)  | directory | A. Bain |Create a directory   | 
-|[mv](https://URLGoesHere.com)  | file 1 file 2 | A. Bain |Move or rename file/directory  | 
-|[pwd](https://URLGoesHere.com)  |  | A. Bain |Print working directory  | 
-|[rm](https://URLGoesHere.com)  | file | A. Bain |Remove or unlink file|
+|[mkdir](https://github.com/AllexusB/3520-AI/wiki/_new#mkdir)  | directory | A. Bain |Create a directory   | 
+|[mv](https://github.com/AllexusB/3520-AI/wiki/_new#mv)  | file 1 file 2 | A. Bain |Move or rename file/directory  | 
+|[pwd](https://github.com/AllexusB/3520-AI/wiki/_new#pwd)  |  | A. Bain |Print working directory  | 
+|[rm](https://github.com/AllexusB/3520-AI/wiki/_new#rm)  | file | A. Bain |Remove or unlink file|
 | |-r| A. Bain |Recursively remove directories and their content  |
 | |fil*e| A. Bain | ? |
 | |*file| A. Bain | Remove all except |
 | |file*| A. Bain | Remove specific file | 
-|[split](https://URLGoesHere.com)  | file | A. Bain | Split files into 1000 lines per file  |
+|[split](https://github.com/AllexusB/3520-AI/wiki/_new#split)  | file | A. Bain | Split files into 1000 lines per file  |
 | |-b| A. Bain | Include byte size in output |
 | |-l| A. Bain | Include records or number lines in output | 
-|[sort](https://URLGoesHere.com)  | file | A. Bain | Group data alphabetically/numerically | 
-|[tail](https://URLGoesHere.com)  | file | A. Bain | Print the last 10 lines of the file to standard output | 
+|[sort](https://github.com/AllexusB/3520-AI/wiki/_new#sort)  | file | A. Bain | Group data alphabetically/numerically | 
+|[tail](https://github.com/AllexusB/3520-AI/wiki/_new#tail)  | file | A. Bain | Print the last 10 lines of the file to standard output | 
 | |-n| A. Bain | Output for the last NUM lines instead |
-|[touch](https://URLGoesHere.com)  | file | A. Bain |Update access and modification times to current time   | 
+|[touch](https://github.com/AllexusB/3520-AI/wiki/_new#touch)  | file | A. Bain |Update access and modification times to current time   | 
 | |-m| A. Bain | Only change the modification time |
 | |-a| A. Bain | Only change the access time |
-|[!](https://URLGoesHere.com)  | | A. Bain |Can be used in conjunction with other symbols. e.g. "!#"   | 
-|[who](https://URLGoesHere.com)  |  | A. Bain | Display information on currently logged in users | 
+|[!](https://github.com/AllexusB/3520-AI/wiki/_new#)  | | A. Bain |Can be used in conjunction with other symbols. e.g. "!#"   | 
+|[who](https://github.com/AllexusB/3520-AI/wiki/_new#who)  |  | A. Bain | Display information on currently logged in users | 
 |  |  |  |   |   
  
 # Cat
