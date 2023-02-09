@@ -1,5 +1,3 @@
-Welcome to the 3520-AI wiki!
-
 | Command | Flags/Params |  Author |  Description/Notes                                         |                 
 | ------- | ------------ | ------- |  --------------------------------------------------------- |
 | [cat](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#cat)| file| Benjamin Diekhoff|  Concatenates a file(s) and displays results|
@@ -9,38 +7,38 @@ Welcome to the 3520-AI wiki!
 | |\<no input> | A. Bain | Home directory|
 | |~ | A. Bain| Home directory |
 | |..| A. Bain| Return to previous directory |
-|[chmod](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#chmod)  | file/dir | A. Bain |Changes the file mode to MODE  | 
-|[cp](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#cp)  | file 1 file 2 | A. Bain |Copies file to designated destination   |  
-|[grep](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#grep)  | keyword file | A. Bain |Searches for string patterns   |
+|[chmod](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#chmod)  | file/dir | A. Bain |Changes the file mode to MODE  | 
+|[cp](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#cp)  | file 1 file 2 | A. Bain |Copies file to designated destination   |  
+|[grep](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#grep)  | keyword file | A. Bain |Searches for string patterns   |
 | | -l | A. Bain| Only file names with selected lines are printed | 
-|[head](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#head)  | file | A. Bain |Print the first 10 lines to standard output for each file   | 
+|[head](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#head)  | file | A. Bain |Print the first 10 lines to standard output for each file   | 
 | |-n | A. Bain| Print the specified value of lines instead of 10 |
-|[help](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#help)  | command | A. Bain |Command line Assistance. Type "help --'command name'" for more info   | 
-|[history](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#history)  |  | A. Bain |Print a list of previous inputted strings   | 
-|[less](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#less)  | file | A. Bain |Read files one page at a time   | 
-|[ls](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#ls)  |  | A. Bain |List files in current directory |
+|[help](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#help)  | command | A. Bain |Command line Assistance. Type "help --'command name'" for more info   | 
+|[history](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#history)  |  | A. Bain |Print a list of previous inputted strings   | 
+|[less](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#less)  | file | A. Bain |Read files one page at a time   | 
+|[ls](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#ls)  |  | A. Bain |List files in current directory |
 | |-a| A. Bain | List all files, including those starting with "." |
 | |-l| A. Bain | Format as a long list |
 | |-h| A. Bain | Print human readable info | 
-|[mkdir](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#mkdir)  | directory | A. Bain |Create a directory   | 
-|[mv](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#mv)  | file 1 file 2 | A. Bain |Move or rename file/directory  | 
-|[pwd](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#pwd)  |  | A. Bain |Print working directory  | 
-|[rm](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#rm)  | file | A. Bain |Remove or unlink file|
+|[mkdir](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#mkdir)  | directory | A. Bain |Create a directory   | 
+|[mv](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#mv)  | file 1 file 2 | A. Bain |Move or rename file/directory  | 
+|[pwd](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#pwd)  |  | A. Bain |Print working directory  | 
+|[rm](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#rm)  | file | A. Bain |Remove or unlink file|
 | |-r| A. Bain |Recursively remove directories and their content  |
 | |fil*e| A. Bain | ? |
 | |*file| A. Bain | Remove all except |
 | |file*| A. Bain | Remove specific file | 
-|[split](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#split)  | file | A. Bain | Split files into 1000 lines per file  |
+|[split](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#split)  | file | A. Bain | Split files into 1000 lines per file  |
 | |-b| A. Bain | Include byte size in output |
 | |-l| A. Bain | Include records or number lines in output | 
-|[sort](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#sort)  | file | A. Bain | Group data alphabetically/numerically | 
-|[tail](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#tail)  | file | A. Bain | Print the last 10 lines of the file to standard output | 
+|[sort](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#sort)  | file | A. Bain | Group data alphabetically/numerically | 
+|[tail](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#tail)  | file | A. Bain | Print the last 10 lines of the file to standard output | 
 | |-n| A. Bain | Output for the last NUM lines instead |
-|[touch](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#touch)  | file | A. Bain |Update access and modification times to current time   | 
+|[touch](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#touch)  | file | A. Bain |Update access and modification times to current time   | 
 | |-m| A. Bain | Only change the modification time |
 | |-a| A. Bain | Only change the access time |
-|[!](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#-2)  | | A. Bain |Can be used in conjunction with other symbols. e.g. "!#"   | 
-|[who](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#who)  |  | A. Bain | Display information on currently logged in users | 
+|[!](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#-2)  | | A. Bain |Can be used in conjunction with other symbols. e.g. "!#"   | 
+|[who](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#who)  |  | A. Bain | Display information on currently logged in users | 
 
 
 |  |  |  |   |   
