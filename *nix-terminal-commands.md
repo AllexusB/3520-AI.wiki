@@ -2,7 +2,7 @@ Welcome to the 3520-AI wiki!
 
 | Command | Flags/Params |  Author |  Description/Notes                                         |                 
 | ------- | ------------ | ------- |  --------------------------------------------------------- |
-| [cat](https://github.com/bgdiekhoff/CPSC-3520-Intro-AI/wiki/*nix-Terminal-Commands-Wiki#cat)| file| Benjamin Diekhoff|  Concatenates a file(s) and displays results|
+| [cat](https://github.com/AllexusB/3520-AI/wiki/*nix-Terminal-Commands-Wiki#cat)| file| Benjamin Diekhoff|  Concatenates a file(s) and displays results|
 |  |-n \<number>  |B. Diekhoff | Set the number of lines to read from the file   |   
 |  |file1.txt file2.txt  | Allexus Bain | Concatenates both files  |       
 |[cd](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#cd)  | directory | A. Bain | Change directory   | 
