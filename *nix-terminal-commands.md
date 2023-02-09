@@ -40,8 +40,7 @@
 |[!](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#-2)  | | A. Bain |Can be used in conjunction with other symbols. e.g. "!#"   | 
 |[who](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/#who)  |  | A. Bain | Display information on currently logged in users | 
 
-
-|  |  |  |   |   
+   
  
 # Cat
 The 'cat' command in the *nix terminal is used to concatenate and display the contents of one or more files. It can also be used to create new files or to append the contents of one file to another. The command can be used in the following way:  
