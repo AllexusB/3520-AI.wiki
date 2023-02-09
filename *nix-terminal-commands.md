@@ -9,13 +9,13 @@ Welcome to the 3520-AI wiki!
 | |\<no input> | A. Bain | Home directory|
 | |~ | A. Bain| Home directory |
 | |..| A. Bain| Return to previous directory |
-|[chmod](https://github.com/AllexusB/3520-AI/wiki/_new#chmod)  | file/dir | A. Bain |Changes the file mode to MODE  | 
-|[cp](https://github.com/AllexusB/3520-AI/wiki/_new#cp)  | file 1 file 2 | A. Bain |Copies file to designated destination   |  
-|[grep](https://github.com/AllexusB/3520-AI/wiki/_new#grep)  | keyword file | A. Bain |Searches for string patterns   |
+|[chmod](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#chmod)  | file/dir | A. Bain |Changes the file mode to MODE  | 
+|[cp](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#cp)  | file 1 file 2 | A. Bain |Copies file to designated destination   |  
+|[grep](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#grep)  | keyword file | A. Bain |Searches for string patterns   |
 | | -l | A. Bain| Only file names with selected lines are printed | 
-|[head](https://github.com/AllexusB/3520-AI/wiki/_new#head)  | file | A. Bain |Print the first 10 lines to standard output for each file   | 
+|[head](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#head)  | file | A. Bain |Print the first 10 lines to standard output for each file   | 
 | |-n | A. Bain| Print the specified value of lines instead of 10 |
-|[help](https://github.com/AllexusB/3520-AI/wiki/_new#help)  | command | A. Bain |Command line Assistance. Type "help --'command name'" for more info   | 
+|[help](https://github.com/AllexusB/3520-AI/wiki/%2Anix-terminal-commands/_edit#help)  | command | A. Bain |Command line Assistance. Type "help --'command name'" for more info   | 
 |[history](https://github.com/AllexusB/3520-AI/wiki/_new#history)  |  | A. Bain |Print a list of previous inputted strings   | 
 |[less](https://github.com/AllexusB/3520-AI/wiki/_new#less)  | file | A. Bain |Read files one page at a time   | 
 |[ls](https://github.com/AllexusB/3520-AI/wiki/_new#ls)  |  | A. Bain |List files in current directory |
